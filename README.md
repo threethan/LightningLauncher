@@ -94,12 +94,6 @@ It can run on any Android device, but has been tailored for the lastest updates 
 ## Relevant Projects
 [Quest Game Tuner](https://github.com/threethan/Quest-Game-Tuner) provides access to graphics settings and more on Meta Quest, integrates with LL. *(Paid)*
 
-[QuestAudioPatcher](https://github.com/threethan/QuestAudioPatcher) patches native apps to support background audio on Quest 2. 
+[MetaMetaData](https://github.com/threethan/MetaMetadata) provides up-to-date icons, banners, and labels used for Meta Quest apps, as seen in Lightning Launcher.
 
-[PiLauncherNG](https://github.com/ValentineShilov/PiLauncherNG) is a more faithful fork of the original PiLauncher.
-
-[DreamGrid](https://github.com/basti564/DreamGrid) no longer works properly on Oculus devices, but may be better for PicoVR.
-
-[MetaMetaData](https://github.com/threethan/MetaMetadata) provides up-to-date icons, banners, and labels used for Meta Quest apps. 
-
-[Oculess](https://github.com/basti564/Oculess) can provide background audio for all apps if configured as your device's owner. *(Advanced)*
+Lightning Launcher is a fork of DreamGrid by [ellie](https://github.com/ptrpaws), which is a fork of PiLauncher originally by [lvonasek](https://github.com/lvonasek). Both are long-discontinued, but Lightning Launcher lives on since 2023!
